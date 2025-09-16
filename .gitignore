@@ -43,5 +43,4 @@ Thumbs.db
 
 # audio output
 *.mp3
-*.wav
 output.*
